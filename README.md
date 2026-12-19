@@ -62,3 +62,24 @@ Indian_EV_Market_Analysis/
 
 ## Author
 Developed as a data analytics portfolio project using Microsoft Power BI.
+---
+
+## Dashboard Preview
+
+### 1. EV Market Overview
+![EV Market Overview](Screenshots/01_EV_Market_Overview.png)
+
+### 2. EV Sales Analysis
+![EV Sales Analysis](Screenshots/02_EV_Sales_Analysis.png)
+
+### 3. Manufacturer Analysis
+![Manufacturer Analysis](Screenshots/03_Manufacturer_Analysis.png)
+
+### 4. State-wise EV Adoption
+![State-wise EV Adoption](Screenshots/04_State_EV_Adoption.png)
+
+### 5. Charging Infrastructure Analysis
+![Charging Infrastructure Analysis](Screenshots/05_Charging_Infrastructure.png)
+
+### 6. Detailed Data Explorer
+![Detailed Data Explorer](Screenshots/06_Detailed_Data_Explorer.png)
